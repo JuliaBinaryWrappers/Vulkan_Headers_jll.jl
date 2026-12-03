@@ -5,5 +5,5 @@ using Base: UUID
 import JLLWrappers
 
 JLLWrappers.@generate_main_file_header("Vulkan_Headers")
-JLLWrappers.@generate_main_file("Vulkan_Headers", UUID("8d446b21-f3ad-5576-a034-752265b9b6f9"))
+JLLWrappers.@generate_main_file("Vulkan_Headers", Base.UUID("8d446b21-f3ad-5576-a034-752265b9b6f9"))
 end  # module Vulkan_Headers_jll
